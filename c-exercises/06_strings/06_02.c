@@ -7,8 +7,8 @@ int main(){
     fgets(name, sizeof(name), stdin);
     printf("Entre your city: ");
     fgets(city, sizeof(city), stdin);
-    printf("\n==== user information ====");
-    printf("\nyour name is: %s", name);
-    printf("\nyour city is: %s\n", city);
+    printf("\n==== user information ====\n");
+    printf("your name is: %s\n", name);
+    printf("your city is: %s\n", city);
     return 0;
 }
